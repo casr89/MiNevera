@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Fotos temporales que se comparten con la app de cámara para hacer la foto -->
+    <cache-path name="fotos_tmp" path="fotos_tmp/" />
+</paths>

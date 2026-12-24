@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+app/build/
+*.iml
+
+# Android Studio / IntelliJ
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Rutas locales de la SDK (cada máquina tiene la suya)
+local.properties
+
+# Artefactos generados
+dist/
+*.apk
+*.aab
+*.keystore
+*.jks
